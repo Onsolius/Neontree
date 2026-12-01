@@ -1,0 +1,28 @@
+{
+  "name": "neontree",
+  "displayName": "NeonTree",
+  "version": "5.0.3",
+  "edition": "portable gift edition",
+  "description": "Adaptive owner-facing interaction and reporting specification",
+  "entry": "SKILL.md",
+  "startup": "STARTUP.md",
+  "designTokens": "design/tokens.json",
+  "designGuide": "design/README.md",
+  "preview": "examples/preview.html",
+  "workflowCount": 18,
+  "capabilities": [
+    "adaptive NEXT",
+    "collapsible status",
+    "copy and confirm",
+    "continuation gating",
+    "deduplication",
+    "critical alerts",
+    "owner settings disclosure"
+  ],
+  "runtime": "host-independent specification; optional static browser preview",
+  "requires": [
+    "assistant access to specification",
+    "host support for requested actions"
+  ],
+  "containsPrivateOperationalData": false
+}
